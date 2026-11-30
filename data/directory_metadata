@@ -1,0 +1,22 @@
+Data Folder Description
+
+This folder has the data used by the Quarto document in the code folder (Assignment 4.1.qmd).
+
+On my computer, this folder contains 3 files:
+
+1. berkeley_dataset.csv - CSV file with admissions data from the University of California, Berkeley in 1973. It has one row for each applicant,
+and 4 columns:
+
+- Year: year the applicant applied
+- Major: major they applied to
+- Gender: applicant's gender
+- Admission: whether the applicant was Accepted or Rejected
+
+This file is listed in .gitignore, so it stays on my computer and is not uploaded to GitHub.
+
+2. .gitkeep - empty placeholder file that lets GitHub keep track of this folder.
+
+3. directory_metadata - this file
+
+Purpose: Quarto document reads berkeley_dataset.csv to calculate admission rates by gender and by major, to see whether gender affected an
+applicant's chance of being admitted.
