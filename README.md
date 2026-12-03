@@ -8,8 +8,8 @@ The data includes 12,763 applicants, with each applicant's major (A through F, o
 
 **Repository layout:**
 
-- code holds the Quarto document
-- data holds a description of the data (directory_metadata) and the data file itself is kept on my computer and listed in .gitignore
+- **code** holds the Quarto document (Assignment 4.1.qmd)
+- **data** holds a description of the data (directory_metadata) and the data file itself is kept on my computer and listed in .gitignore
 
 ## Implementation
 
