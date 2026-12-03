@@ -60,4 +60,5 @@ Looking at all of the applicants together, about 34.6% of women were admitted co
 The overall gap comes from **which majors** people applied to. Women applied more often to the more competitive majors, which lowered their overall admission rate. Based on this data, gender does **not** appear to play a significant role in an applicant's chance of admission.
 
 The graph below shows the difference between the male and female admission rates in each major (green bars mean women were admitted more often, and blue bars mean men were):
+
 <img width="617" height="352" alt="Screenshot 2026-12-03 at 10 26 44 AM" src="https://github.com/user-attachments/assets/e686fd8b-05f1-4fce-acd1-de2da5b740db" />
